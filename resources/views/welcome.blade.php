@@ -3,24 +3,24 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Stock Sphere - Stock trading and Investment Platform</title>
 
     <!--
     - favicon
   -->
-    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" />
 
     <!--
     - custom css link
   -->
-    <link rel="stylesheet" href="{{ asset('./assets/css/style.css') }}">
+    <link rel="stylesheet" href="{{ asset('./assets/css/style.css') }}" />
 
     <!--
     - google font link
   -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
@@ -539,256 +539,56 @@
 
                     <div class="market-tab">
 
-                        <ul class="tab-nav">
-
-                            <li>
-                                <button class="tab-btn active">Stocks</button>
-                            </li>
-                        </ul>
-
-                        <table class="market-table">
-
-                            <thead class="table-head">
-
-                                <tr class="table-row table-title">
-
-                                    <th class="table-heading"></th>
-
-                                    <th class="table-heading" scope="col">#</th>
-
-                                    <th class="table-heading" scope="col">Name</th>
-
-                                    <th class="table-heading" scope="col">Last Price</th>
-
-                                    <th class="table-heading" scope="col">24h %</th>
-
-                                    <th class="table-heading" scope="col">Market Cap</th>
-
-                                    <th class="table-heading" scope="col">Last 7 Days</th>
-
-                                    <th class="table-heading"></th>
-
-                                </tr>
-
-                            </thead>
-
-                            <tbody class="table-body">
-
-                                <tr class="table-row">
-
-                                    <td class="table-data">
-                                        <button class="add-to-fav" aria-label="Add to favourite" data-add-to-fav>
-                                            <ion-icon name="star-outline" aria-hidden="true"
-                                                class="icon-outline"></ion-icon>
-                                            <ion-icon name="star" aria-hidden="true" class="icon-fill"></ion-icon>
-                                        </button>
-                                    </td>
-
-                                    <th class="table-data rank" scope="row">1</th>
-
-                                    <td class="table-data">
-                                        <div class="wrapper">
-                                            <img src="./assets/images/coin-1.svg" width="20" height="20"
-                                                alt="Bitcoin logo" class="img">
-
-                                            <h3>
-                                                <a href="#" class="coin-name">Bitcoin <span
-                                                        class="span">BTC</span></a>
-                                            </h3>
-                                        </div>
-                                    </td>
-
-                                    <td class="table-data last-price">$56,623.54</td>
-
-                                    <td class="table-data last-update green">+1.45%</td>
-
-                                    <td class="table-data market-cap">$2,780,423,640,582</td>
-
-                                    <td class="table-data">
-                                        <img src="./assets/images/chart-1.svg" width="100" height="40"
-                                            alt="profit chart" class="chart">
-                                    </td>
-
-                                    <td class="table-data">
-                                        <a href="{{ route('login') }}" class="btn btn-outline"
-                                            style="text-align: center">Trade</a>
-                                    </td>
-
-                                </tr>
-
-                                <tr class="table-row">
-
-                                    <td class="table-data">
-                                        <button class="add-to-fav" aria-label="Add to favourite" data-add-to-fav>
-                                            <ion-icon name="star-outline" aria-hidden="true"
-                                                class="icon-outline"></ion-icon>
-                                            <ion-icon name="star" aria-hidden="true" class="icon-fill"></ion-icon>
-                                        </button>
-                                    </td>
-
-                                    <th class="table-data rank" scope="row">2</th>
-
-                                    <td class="table-data">
-                                        <div class="wrapper">
-                                            <img src="./assets/images/coin-2.svg" width="20" height="20"
-                                                alt="Ethereum logo" class="img">
-
-                                            <h3>
-                                                <a href="#" class="coin-name">Ethereum <span
-                                                        class="span">ETH</span></a>
-                                            </h3>
-                                        </div>
-                                    </td>
-
-                                    <td class="table-data last-price">$56,623.54</td>
-
-                                    <td class="table-data last-update red">-5.12%</td>
-
-                                    <td class="table-data market-cap">$880,423,640,582</td>
-
-                                    <td class="table-data">
-                                        <img src="./assets/images/chart-2.svg" width="100" height="40"
-                                            alt="loss chart" class="chart">
-                                    </td>
-
-                                    <td class="table-data">
-                                        <a href="{{ route('login') }}" class="btn btn-outline"
-                                            style="text-align: center">Trade</a>
-                                    </td>
-
-                                </tr>
-
-                                <tr class="table-row">
-
-                                    <td class="table-data">
-                                        <button class="add-to-fav" aria-label="Add to favourite" data-add-to-fav>
-                                            <ion-icon name="star-outline" aria-hidden="true"
-                                                class="icon-outline"></ion-icon>
-                                            <ion-icon name="star" aria-hidden="true" class="icon-fill"></ion-icon>
-                                        </button>
-                                    </td>
-
-                                    <th class="table-data rank" scope="row">3</th>
-
-                                    <td class="table-data">
-                                        <div class="wrapper">
-                                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Tesla_logo.png"
-                                                width="20" height="20" alt="BNB logo" class="img">
-
-                                            <h3>
-                                                <a href="#" class="coin-name">Tesla Inc.<span
-                                                        class="span">TSLA</span></a>
-                                            </h3>
-                                        </div>
-                                    </td>
-
-                                    <td class="table-data last-price">$288.87</td>
-
-                                    <td class="table-data last-update green">+13.75%</td>
-
-                                    <td class="table-data market-cap">-</td>
-
-                                    <td class="table-data">
-                                        <img src="./assets/images/chart-1.svg" width="100" height="40"
-                                            alt="loss chart" class="chart">
-                                    </td>
-
-                                    <td class="table-data">
-                                        <a href="{{ route('login') }}" class="btn btn-outline"
-                                            style="text-align: center">Trade</a>
-                                    </td>
-
-                                </tr>
-
-                                <tr class="table-row">
-
-                                    <td class="table-data">
-                                        <button class="add-to-fav" aria-label="Add to favourite" data-add-to-fav>
-                                            <ion-icon name="star-outline" aria-hidden="true"
-                                                class="icon-outline"></ion-icon>
-                                            <ion-icon name="star" aria-hidden="true" class="icon-fill"></ion-icon>
-                                        </button>
-                                    </td>
-
-                                    <th class="table-data rank" scope="row">4</th>
-
-                                    <td class="table-data">
-                                        <div class="wrapper">
-                                            <img src="https://upload.wikimedia.org/wikipedia/sco/thumb/2/21/Nvidia_logo.svg/1200px-Nvidia_logo.svg.png"
-                                                width="20" height="20" alt="Tether logo" class="img">
-
-                                            <h3>
-                                                <a href="#" class="coin-name">Nivida Corp. <span
-                                                        class="span">NVDA</span></a>
-                                            </h3>
-                                        </div>
-                                    </td>
-
-                                    <td class="table-data last-price">$145.56</td>
-
-                                    <td class="table-data last-update green">+3.15%</td>
-
-                                    <td class="table-data market-cap">-</td>
-
-                                    <td class="table-data">
-                                        <img src="./assets/images/chart-1.svg" width="100" height="40"
-                                            alt="profit chart" class="chart">
-                                    </td>
-
-                                    <td class="table-data">
-                                        <a href="{{ route('login') }}" class="btn btn-outline"
-                                            style="text-align: center">Trade</a>
-                                    </td>
-
-                                </tr>
-
-
-
-                                <tr class="table-row">
-
-                                    <td class="table-data">
-                                        <button class="add-to-fav" aria-label="Add to favourite" data-add-to-fav>
-                                            <ion-icon name="star-outline" aria-hidden="true"
-                                                class="icon-outline"></ion-icon>
-                                            <ion-icon name="star" aria-hidden="true" class="icon-fill"></ion-icon>
-                                        </button>
-                                    </td>
-
-                                    <th class="table-data rank" scope="row">5</th>
-
-                                    <td class="table-data">
-                                        <div class="wrapper">
-                                            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
-                                                width="20" height="20" alt="Solana logo" class="img">
-
-                                            <h3>
-                                                <a href="#" class="coin-name">Apple Inc. <span
-                                                        class="span">AAPL</span></a>
-                                            </h3>
-                                        </div>
-                                    </td>
-
-                                    <td class="table-data last-price">$222.72</td>
-
-                                    <td class="table-data last-update green">+0.5%</td>
-
-                                    <td class="table-data market-cap">-</td>
-
-                                    <td class="table-data">
-                                        <img src="./assets/images/chart-1.svg" width="100" height="40"
-                                            alt="profit chart" class="chart">
-                                    </td>
-
-                                    <td class="table-data">
-                                        <a href="{{ route('login') }}" class="btn btn-outline"
-                                            style="text-align: center">Trade</a>
-                                    </td>
-
-                                </tr>
-
-                            </tbody>
-
-                        </table>
+                        <!-- TradingView Widget BEGIN -->
+                        <div class="tradingview-widget-container">
+                            <div class="tradingview-widget-container__widget"></div>
+                            <div class="tradingview-widget-copyright"></div>
+                            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js" async>
+                                {
+                                    "width": "100%",
+                                    "height": "450",
+                                    "symbolsGroups": [{
+                                            "name": "Stocks",
+                                            "symbols": [{
+                                                    "name": "NASDAQ:TSLA"
+                                                },
+                                                {
+                                                    "name": "NASDAQ:NVDA"
+                                                },
+                                                {
+                                                    "name": "NASDAQ:AAPL"
+                                                },
+                                                {
+                                                    "name": "NASDAQ:MSTR"
+                                                },
+                                                {
+                                                    "name": "NASDAQ:AMZN"
+                                                },
+                                                {
+                                                    "name": "NASDAQ:META"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "name": "Crypto",
+                                            "symbols": [{
+                                                    "name": "BITSTAMP:BTCUSD"
+                                                },
+                                                {
+                                                    "name": "COINBASE:ETHUSD"
+                                                }
+                                            ]
+                                        }
+                                    ],
+                                    "showSymbolLogo": true,
+                                    "isTransparent": false,
+                                    "colorTheme": "dark",
+                                    "locale": "en",
+                                    "backgroundColor": "#131722"
+                                }
+                            </script>
+                        </div>
+                        <!-- TradingView Widget END -->
 
                     </div>
 
